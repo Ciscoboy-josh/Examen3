@@ -17,6 +17,8 @@ public class HelloController {
     @FXML
     private Rectangle rectangulo;
     @FXML
+    private Rectangle rectangulo1;
+    @FXML
     private Box cuadrado;
     @FXML
     private TextField campo1;
@@ -24,24 +26,51 @@ public class HelloController {
     private TextField campo2;
     @FXML
     private void onCirculo(){
+
         circulo.setVisible(false);
+        circulo.setVisible(true);
+
+
     }
     @FXML
     private void onRectangulo(){
+
         rectangulo.setVisible(false);
+        rectangulo.setVisible(true);
+
     }
     @FXML
     private void onCuadrado(){
+
         cuadrado.setVisible(false);
+        cuadrado.setVisible(true);
+
     }
 
 
 
     @FXML
-    protected void Circulo1(){
+    private void FormulaCirculo(){
         double radio = Double.parseDouble(campo1.getText());
         double pi = 3.1416;
-        resultado = ("El resultado es" + ());
+        resultado.setText("el resultado es" + (radio*radio * pi));
+
+
+    }
+    @FXML
+    private void FormulaRectangulo(){
+        double base = Double.parseDouble(campo1.getText());
+        double altura = Double.parseDouble(campo2.getText());
+        resultado.setText("el resultado es" + (base * altura));
+
+
+    }
+    @FXML
+    private void FormulaCuadrado(){
+        double lado = Double.parseDouble(campo1.getText());
+        resultado.setText("el resultado es" + (lado * lado));
+
 
     }
 }
+
